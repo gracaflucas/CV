@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas Graça | Software Developer</title>
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+    <nav>
+    <a href="#home" class="active">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+  </nav>
+
+  <header id="home">
+    <h1>Lucas Graça</h1>
+    <p>Software Developer</p>
+    <div class="contact">
+      <a href="mailto:lucasgraca.adm@gmail.com">📧 Email</a> |
+      <a href="https://linkedin.com/in/lucasgraca" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/gracaflucas" target="_blank">GitHub</a>
+    </div>
+  </header>
+
+  <section id="about" class="about">
+    <h2>About Me</h2>
+    <p>
+      Based in Portugal since 2021 and originally from Brazil, I am a passionate <strong>Software Developer</strong> with a strong foundation in 
+      <strong>C/C++</strong>, <strong>systems programming</strong>, and <strong>networking</strong>. With hands-on experience in 
+      <strong>problem-solving</strong> and <strong>low-level programming</strong>, I’m eager to contribute to real-world projects and collaborate within a 
+      supportive, innovative team to continue growing my skills and impact.
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>Key Skills</h2>
+    <ul>
+      <li><strong>Programming:</strong> C, C++, Python, SQL, HTML, CSS, Javascript</li>
+      <li><strong>Systems:</strong> Linux, Windows</li>
+      <li><strong>DevOps & Tools:</strong> Docker, Git, Shell Scripting, Microsoft Office</li>
+      <li><strong>Networking:</strong> Subnetting, IP Routing, Troubleshooting</li>
+    </ul>
+  </section>
+
+  <section id="education" class="education">
+    <h2>Education</h2>
+    <div class="edu-item">
+      <h3>42 Porto - Computer Science</h3>
+      <p><em>Dec 2023 – Present</em></p>
+      <p>Coursework: Systems Programming, Unix Tools, Memory Management, Algorithms, Networking, Low-Level C Programming</p>
+    </div>
+    <div class="edu-item">
+      <h3>UCAM</h3>
+      <p><em>Jul 2014 – Jul 2020</em></p>
+      <p>Bachelor in Business (2014-2018) and Finances (2018-2020)</p>
+    </div>
+  </section>
+
+  <section id="experience" class="experience">
+    <h2>Experience</h2>
+    <div class="exp-item">
+      <h3>Team Member - Fresh Products Department | Continente</h3>
+      <p><em>Mar 2024 – Present</em></p>
+      <ul>
+        <li>Worked collaboratively in a team-oriented environment, meeting strict time and quality standards with autonomy.</li>
+        <li>Developed communication and interpersonal skills through daily interactions with diverse customers and colleagues.</li>
+      </ul>
+    </div>
+    <div class="exp-item">
+      <h3>Professional Experience During Relocation – Portugal</h3>
+      <p><em>Oct 2021 – Oct 2023</em></p>
+      <p>Diverse experience in customer service, hospitality, and administrative roles (McDonald’s, CroisEurope, ERA Real Estate).</p>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <ul>
+      <li><strong><a href="https://github.com/gracaflucas/CPP-Modules" target="_blank">C++ OOP Projects</a>:</strong> Designed programs using OOP principles.</li>
+      <li><strong>IP Routing & Subnetting:</strong> Built and tested network scenarios with IP routing and subnetting.</li>
+      <li><strong><a href="https://github.com/gracaflucas/42_Minishell" target="_blank">Minishell in C</a>:</strong> Implemented a custom Unix-style shell with parsing, execution, pipes, and redirection.</li>
+      <li><strong>Hackathon:</strong> Built a website prototype in WordPress in 48 hours, under pressure.</li>
+    </ul>
+  </section>
+
+  <section class="languages">
+    <h2>Languages</h2>
+    <p>Portuguese (Native), English (Fluent - C1), German (Intermediate - B1)</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Lucas Graça | Last Updated: August 2025</p>
+  </footer>
+</body>
+
+<script>
+  const sections = document.querySelectorAll("section");
+  const navLinks = document.querySelectorAll("nav a");
+
+  window.addEventListener("scroll", () => {
+    let current = "";
+    const scrollY = window.pageYOffset;
+
+    sections.forEach(section => {
+      const sectionTop = section.offsetTop - 120;
+      const sectionHeight = section.clientHeight;
+
+      if (scrollY >= sectionTop && scrollY < sectionTop + sectionHeight) {
+        current = section.getAttribute("id");
+      }
+    });
+
+    navLinks.forEach(link => {
+      link.classList.remove("active");
+      if (link.getAttribute("href").includes(current)) {
+        link.classList.add("active");
+      }
+    });
+  });
+</script>
+
+</html>
